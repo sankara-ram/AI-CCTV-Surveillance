@@ -38,3 +38,9 @@ This project uses computer vision and deep learning to monitor live camera feed.
 ---
 
 ## 📁 Project Structure
+AI_CCTV_Surveillance/
+│── main.py
+│── requirements.txt
+│── screenshots/
+│── recordings/
+│── logs/
